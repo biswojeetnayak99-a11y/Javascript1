@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <script>
+    class fruits{
+        constructor(name,price,colour){
+            this.name=name;
+            this.price=price;
+            this.colour=colour;
+        }
+         details(){
+           document.write(this.name+" "+this.price+" "+this.colour);
+        }
+        isexpensive(){
+            if(this.price>100){
+                document.write("<br>" +"yes expensive");
+            }
+        }
+    }
+    let obj=new fruits("apple",120,"red");
+    obj.details();
+    obj.isexpensive();
+   </script> 
+</body>
+</html>

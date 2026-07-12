@@ -1,0 +1,32 @@
+/* .heading{
+    color: #7ce514;
+    background-color: beige;
+    text-decoration: wavy;
+    text-align: center;
+}
+#smallheading{
+    color: aqua;
+    background-color: yellowgreen;
+    text-align: center;
+}
+body{
+background-color: plum;
+}
+p{
+color:#0d1406;
+text-align: center;
+text-shadow: #7ce514;
+}
+#button{
+    color:palevioletred;
+   background-color: #7ce514;
+   */
+#div{
+   height: 100px;
+   width:100px;
+  background-color : blue;
+  border :solid black 1px;
+ text-align:center ;
+   
+   
+}

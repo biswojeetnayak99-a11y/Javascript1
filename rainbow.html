@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rainbow</title>
+    <style>div {
+            width: 300px;
+            height: 50px;
+        }
+    </style>
+</head>
+<body>
+    <div id="red"></div>
+    <div id="orange"></div>
+    <div id="yellow"></div>
+    <div id="green"></div>
+    <div id="blue"></div>
+    <div id="indigo"></div>
+    <div id="violet"></div>
+    <button onclick="rainbow()">rainbow</button>
+    <script>
+        function rainbow(){
+            el1=document.getElementById("red")
+            el2=document.getElementById("orange")
+            el3=document.getElementById("yellow")
+            el4=document.getElementById("green")
+            el5=document.getElementById("blue")
+            el6=document.getElementById("indigo")
+            el7=document.getElementById("violet")
+            el1.style.backgroundColor="red";
+            el2.style.backgroundColor="orange";
+            el3.style.backgroundColor="yellow";
+            el4.style.backgroundColor="green";
+            el5.style.backgroundColor="blue";
+            el6.style.backgroundColor="indigo";
+            el7.style.backgroundColor="violet";
+        }
+    </script>
+</body>
+</html>

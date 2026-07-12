@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RedGreen</title>
+</head>
+<body>
+    <div id="square" style="height: 250px;width:250px;"></div>
+    <button onclick="redgreen()">RedGreen</button>
+    <script>
+         is=false;
+        function redgreen(){
+           
+        if(is==false){
+            el=document.getElementById("square");
+            el.style.backgroundColor="red";
+            is=true;
+        }
+        else{
+             el=document.getElementById("square");
+            el.style.backgroundColor="green";
+            is=false;
+        }
+        }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RGB</title>
+</head>
+<body>
+    <div id="square" style="height:250px;width:250px;"></div>
+    <script>
+        ele=document.getElementById("square")
+        document.addEventListener("keypress",function(event){
+            if(event.keyCode==114){
+                ele.style.backgroundColor="red";
+            }
+            else if(event.keyCode==103){
+                ele.style.backgroundColor="green";
+            }
+            else if(event.keyCode==98){
+                 ele.style.backgroundColor="blue";
+            }
+            else if(event.keyCode==121){
+                 ele.style.backgroundColor="yellow";
+            }
+             else if(event.keyCode==112){
+                 ele.style.backgroundColor="purple";
+            }
+            else if(event.keyCode==111){
+                 ele.style.backgroundColor="orange";
+            }
+        })
+    </script>
+</body>
+</html>

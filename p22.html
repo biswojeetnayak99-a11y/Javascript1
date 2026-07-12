@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Write Line</title>
+</head>
+<body>
+<canvas id='mycanvas' width='400' 
+height='200' style="border:1px solid 
+#d3d3d3;"></canvas>
+<script>
+canvas = document.getElementById("myCanvas");
+ctx = canvas.getContext('2d')
+ctx.font = "30px Arial";
+ctx.fillText("Hello Canvas", 50, 50);
+ctx.font = "bold 50px Times";
+ctx.strokeText("Hello World", 50, 50);
+</script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     password<input id="pa">
+    <button onclick="pass()">ENTER</button>
+    <br>
+    <br>
+    <button onclick="run()">RUN</button>
+ 
+    <div id="result">
+
+    </div>
+    <script>
+     let a;
+   function pass(){
+   a=document.getElementById("pa").value;
+   }
+   
+    function run(){
+     b=Math.floor(Math.random()*10000);
+     while(b!=Number(a)){
+      b=Math.floor(Math.random()*10000);
+     }
+     if(b==a){
+        ele=document.getElementById("result");
+        ele.innerHTML="your password is "+b;
+     }
+    }
+    </script>
+</body>
+</html>

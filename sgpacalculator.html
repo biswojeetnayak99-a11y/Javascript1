@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SGPA CALCULATOR</title>
+    <style>
+        
+    </style>
+</head>
+<body>
+    <h1 style="text-align: center;">SGPA CALCULATOR</h1>
+    <div style="text-align: center;">
+    subject1:<input type="number" placeholder="credit" id="credit1"> <input type="number" placeholder="secured grade" id="grade1">
+    <br>
+    subject2:<input type="number" placeholder="credit" id="credit2"> <input type="number" placeholder="secured grade" id="grade2">
+    <br>
+    subject3:<input type="number" placeholder="credit" id="credit3"> <input type="number" placeholder="secured grade" id="grade3">
+    <br>
+    subject4:<input type="number" placeholder="credit" id="credit4"> <input type="number" placeholder="secured grade" id="grade4">
+    <br>
+    subject5:<input type="number" placeholder="credit" id="credit5"> <input type="number" placeholder="secured grade" id="grade5">
+    <br>
+    subject6:<input type="number" placeholder="credit" id="credit6"> <input type="number" placeholder="secured grade" id="grade6">
+    <br>
+    <button onclick="sgpa()">result</button>
+    </div>
+    <br>
+    <div id="result" style="text-align: center;"></div> 
+    <script>
+        function sgpa(){
+            el1=Number(document.getElementById("credit1").value);
+            el2=Number(document.getElementById("grade1").value);
+            el3=Number(document.getElementById("credit2").value);
+            el4=Number(document.getElementById("grade2").value);
+            el5=Number(document.getElementById("credit3").value);
+            el6=Number(document.getElementById("grade3").value);
+            el7=Number(document.getElementById("credit4").value);
+            el8=Number(document.getElementById("grade4").value);
+            el9=Number(document.getElementById("credit5").value);
+            el10=Number(document.getElementById("grade5").value);
+            el11=Number(document.getElementById("credit6").value);
+            el12=Number(document.getElementById("grade6").value);
+            result=(el1*el2)+(el3*el4)+(el5*el6)+(el7*el8)+(el9*el10)+(el11*el12);
+            credit=el1+el3+el5+el7+el9+el11;
+            total=result/credit;
+            el=document.getElementById("result");
+            el.innerHTML="SGPA :"+total;
+        }
+    </script>
+</body>
+</html>
